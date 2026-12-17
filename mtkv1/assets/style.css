@@ -852,3 +852,14 @@ input[type=color] {
   .hero-stats { gap: 8px; }
   .stat-num { font-size: 26px; }
 }
+
+/* Menyembunyikan scrollbar secara visual tanpa mematikan fungsi scroll */
+html, body {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Edge lama */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera, Edge baru */
+}
